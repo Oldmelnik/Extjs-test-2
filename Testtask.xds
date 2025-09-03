@@ -1,0 +1,62 @@
+{
+    "name": "Testtask",
+    "settings": {
+        "cmd": {
+            "license": "commercial",
+            "cmdVersion": "7.6.0.87",
+            "frameworkVersion": "7.6.0.41"
+        },
+        "urlPrefixTemplate": "http://localhost/img/testovoe/Testtask",
+        "urlPrefix": "http://localhost/img/testovoe/Testtask",
+        "canvasControls": {
+            "viewportSize": {
+                "name": "Auto Expand",
+                "builtIn": true,
+                "height": null,
+                "width": null
+            }
+        },
+        "exportPath": "D:/xampp/htdocs/Launch",
+        "spacesToIndent": 4,
+        "sdkPath": "",
+        "lineEnding": "CRLF",
+        "genTimestamps": false,
+        "cacheBust": false,
+        "buildShouldOverwriteIndex": true,
+        "generateArchitectVersion": true
+    },
+    "xdsVersion": "4.3.2",
+    "xdsBuild": 19,
+    "schemaVersion": 1,
+    "upgradeVersion": 310000000001,
+    "framework": "ext76",
+    "viewOrderMap": {
+        "view": [
+            "2bfb81b1-f6c3-40b6-9718-124f76f04f17",
+            "c1a89b48-da65-49e4-97d1-397f1b37f763",
+            "b0002c8d-ce29-41f8-88ec-b5e9be4f2320",
+            "0d45650a-e571-4114-8bf8-4c5b8c44f0a5",
+            "2592c726-eb65-42bc-af5d-c71a3e5ad541",
+            "59ca9913-f5a4-45d5-8854-9e5a097abfd5"
+        ],
+        "store": [
+            "87f48978-ef35-4439-b8f6-60127216483f",
+            "a9904fdf-d63c-4501-993d-b5f471e3d79d",
+            "c1499791-cfb5-43eb-b3cf-a8d726613fc3",
+            "2ce3e00a-b2bc-42a8-986c-bfefcb3f5be9"
+        ],
+        "controller": [],
+        "model": [
+            "d7e4a6a8-1935-4fcf-ac66-1eba17d0c840",
+            "7b90c1e6-ae92-4455-9089-5efa66353964"
+        ],
+        "resource": [
+            "9ef6756a-3bab-42d4-b933-97f50c756068",
+            "8c3088db-e0fb-4380-aea3-ec5df25c984f",
+            "90bae0c1-e2b2-43a0-8907-102d5161a4fe"
+        ],
+        "app": [
+            "application"
+        ]
+    }
+}
